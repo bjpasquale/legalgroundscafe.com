@@ -12,7 +12,7 @@ GitHub Pages. See `CLAUDE.md` for how the pieces fit.
 - Address, phone, links: `data/site.json`.
 
 ## Facts
-Confirmed 12/16/2026: opening year 2017, patio heaters, free 90-minute room (Ben); Nextdoor favorite 2020–2024 and Eat This, Not That! 2022 (verified online).
+Confirmed 12/16/2026: opening year 2017, patio heaters, private room free for groups of 6–16 for up to 90 minutes, no separate small-meeting booking (Ben); Nextdoor favorite 2020–2024 and Eat This, Not That! 2022 (verified online).
 Still open: the menu is the March 2025 print; update it after the January 2027 price decision.
 
 ## Photos wanted

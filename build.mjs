@@ -158,7 +158,7 @@ ${body}
 `;
 }
 
-const SPEC = `<div class="spec"><div><b>${site.privateRoom.min}–${site.privateRoom.max}</b><span>seats at one long table</span></div><div><b>$0</b><span>reservation fee</span></div><div><b>Free parking lot</b><span>parking behind the building</span></div></div>`;
+const SPEC = `<div class="spec"><div><b>${site.privateRoom.min}–${site.privateRoom.max}</b><span>seats at one long table</span></div><div><b>$0</b><span>for up to ${site.conferenceRoomMinutes} minutes</span></div><div><b>Free parking lot</b><span>parking behind the building</span></div></div>`;
 const ph = (label, ratio = "r43") => `<div class="ph ${ratio}" aria-hidden="true">Photo coming:<br>${esc(label)}</div>`;
 
 // ---------- Pages ----------
@@ -200,7 +200,7 @@ const home = () => `
       <li><b>Parking</b><span>Free, in our lot behind the building.</span></li>
       <li><b>Wi-Fi</b><span>Free. Laptops are welcome.</span></li>
       <li><b>Outdoor seating</b><span>A patio with heaters, so it stays useful into the cooler months.</span></li>
-      <li><b>The private room</b><span>Groups of ${site.privateRoom.min} to ${site.privateRoom.max} can book it free. Smaller meeting? It's free for up to ${site.conferenceRoomMinutes} minutes. <a href="${u("/private-room/")}">Details and booking</a>.</span></li>
+      <li><b>The private room</b><span>Free to reserve for a group of ${site.privateRoom.min} to ${site.privateRoom.max}, for up to ${site.conferenceRoomMinutes} minutes. <a href="${u("/private-room/")}">Details and booking</a>.</span></li>
       <li><b>Local art</b><span>Paintings by local artists on the walls. Artists, <a href="${u("/story/#art")}">ask about showing yours</a>.</span></li>
       <li><b>Kids</b><span>Welcome, and we have high chairs.</span></li>
       <li><b>Gift cards</b><span>By email in a minute, or a physical card at the register.</span></li>
@@ -214,7 +214,7 @@ const home = () => `
     <div>
       <span class="label">The private room</span>
       <h2>Your own room, no fee.</h2>
-      <p>A long table for ${site.privateRoom.min} to ${site.privateRoom.max}, a screen on the wall, and a door that closes. Book clubs, firm lunches, birthdays, depositions that need coffee. Smaller meeting? Use it free for up to ${site.conferenceRoomMinutes} minutes.</p>
+      <p>A long table for ${site.privateRoom.min} to ${site.privateRoom.max}, a screen on the wall, and a door that closes. Book clubs, firm lunches, birthdays, depositions that need coffee. Free for up to ${site.conferenceRoomMinutes} minutes.</p>
       ${SPEC}
       <a class="btn" href="${u("/private-room/")}">Request a date</a>
     </div>
@@ -290,7 +290,7 @@ const privateRoom = () => `
   <div class="prose">
     <h2>How it works</h2>
     <p>Send the form below, or call the café at <a href="tel:${site.phoneTel}">${esc(site.phone)}</a> and ask for Jeff or Sam, with a date, a time, and a headcount. We confirm by email, usually within a business day. Order from the regular menu when you arrive.</p>
-    <p>Need it for a smaller meeting? The same room is free for up to ${site.conferenceRoomMinutes} minutes. Same form, or just call.</p>
+    <p>Bookings are free and run up to ${site.conferenceRoomMinutes} minutes.</p>
     <h2 id="request">Request a date</h2>
   </div>
   <form action="${site.formEndpoint}" method="POST" aria-labelledby="request">
@@ -303,8 +303,8 @@ const privateRoom = () => `
     <div class="grid2">
       <div class="field"><label for="f-date">Date</label><input id="f-date" type="date" name="date" required></div>
       <div class="field"><label for="f-time">Time</label><input id="f-time" type="time" name="time" required></div>
-      <div class="field"><label for="f-count">How many people</label><input id="f-count" type="number" name="headcount" min="1" max="${site.privateRoom.max}" inputmode="numeric" required></div>
-      <div class="field"><label for="f-len">How long</label><select id="f-len" name="length"><option>Up to 90 minutes</option><option>Two to three hours</option><option>Longer, let's talk</option></select></div>
+      <div class="field"><label for="f-count">How many people</label><input id="f-count" type="number" name="headcount" min="${site.privateRoom.min}" max="${site.privateRoom.max}" inputmode="numeric" required></div>
+      <div class="field"><label for="f-len">How long</label><select id="f-len" name="length"><option>About an hour</option><option>Up to ${site.conferenceRoomMinutes} minutes</option></select></div>
       <div class="field"><label for="f-occ">Occasion</label><input id="f-occ" name="occasion" placeholder="Book club, lunch meeting, birthday…"></div>
       <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" required autocomplete="name"></div>
       <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" name="email" required autocomplete="email"></div>
@@ -334,7 +334,7 @@ const visit = () => `
   <ul>
     <li><b>Inside:</b> a European-style room with a marble counter, small tables, a copper ceiling, and paintings by local artists. Laptops welcome, and the Wi-Fi is free.</li>
     <li><b>Outside:</b> a patio with heaters for the shoulder seasons, and flowers all summer.</li>
-    <li><b>The private room:</b> groups of ${site.privateRoom.min} to ${site.privateRoom.max} can book it free. Smaller meeting? It's free for up to ${site.conferenceRoomMinutes} minutes. <a href="${u("/private-room/")}">Book it here</a>.</li>
+    <li><b>The private room:</b> free to reserve for a group of ${site.privateRoom.min} to ${site.privateRoom.max}, for up to ${site.conferenceRoomMinutes} minutes. <a href="${u("/private-room/")}">Book it here</a>.</li>
   </ul>
   <h2>Bringing kids</h2>
   <p>Kids are welcome. We have high chairs, and a PB&amp;J on sourdough is on the menu for them. Weekday mornings are the calmest time to come with little ones.</p>
@@ -401,7 +401,7 @@ const notFound = () => `
 const pages = [
   { path: "/", current: "/", title: site.name, desc: `${site.tagline} Open ${hoursLine}. Free parking, free Wi-Fi, a private room for groups.`, body: home() },
   { path: "/menu/", current: "/menu/", title: "Menu", desc: `Coffee by ${site.roaster.name}, breakfast sandwiches, salmon avocado toast, quiche of the day, salads and paninis. Prices as of ${menu.asOf}.`, body: menuPage(), ld: menuLd },
-  { path: "/private-room/", current: "/private-room/", title: "Private Room", desc: `A private dining room for ${site.privateRoom.min} to ${site.privateRoom.max} in Elsmere, Delaware, with no reservation fee. Request a date online.`, body: privateRoom() },
+  { path: "/private-room/", current: "/private-room/", title: "Private Room", desc: `A private dining room for ${site.privateRoom.min} to ${site.privateRoom.max} in Elsmere, Delaware, free to reserve for up to ${site.conferenceRoomMinutes} minutes. Request a date online.`, body: privateRoom() },
   { path: "/visit/", current: "/visit/", title: "Visit", desc: `${addr1}, ${addr2}. Hours, parking, patio, Wi-Fi, and bringing kids.`, body: visit() },
   { path: "/story/", current: "/story/", title: "Our Story", desc: "Why a Wilmington law firm opened a European-style café in Elsmere in 2017.", body: story() },
   { path: "/press/", current: "/press/", title: "Press & Reviews", desc: "USA Today's best coffee shop in Delaware, and what guests say on Google, Yelp and TripAdvisor.", body: pressPage() },
