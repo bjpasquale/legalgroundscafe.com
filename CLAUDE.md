@@ -18,8 +18,8 @@ Squarespace site in September 2026. Ben manages it; the café is presented by th
   `BASE=/<repo>` for the preview URL; adding `CNAME` (containing `legalgroundscafe.com`) switches
   it to the domain root.
 - **Newsletter signup** links to Square's free hosted sign-up page (`site.json → signupUrl`); those emails land in Square's Collected Emails as the café's own data and export normally.
-- **Forms** (private room request) post to FormSubmit at `site.json → formEndpoint`
-  (info@legalgroundscafe.com). FormSubmit needs a one-time activation click from that inbox after
+- **Forms** (private room request) post to FormSubmit at `site.json → formEndpoint` (cafegroup@dplaw.com, the café staff list, which accepts outside mail; Ben 12/16/2026)
+  FormSubmit needs a one-time activation click from that inbox after
   the first submission. No account, no server.
 
 - **Photos:** `assets/img/`. Placeholders (`.ph` blocks in `build.mjs`) mark where real photos go;
@@ -33,7 +33,7 @@ Squarespace site in September 2026. Ben manages it; the café is presented by th
   Never transfer first; Squarespace blocks nameserver edits while a transfer is pending.
 - GitHub Pages records: four apex A records (185.199.108–111.153) + `www` CNAME →
   `bjpasquale.github.io`. Enforce HTTPS in repo settings once the cert issues.
-- Email: the domain has never had mail. Porkbun email forwarding sends info@ → lucretiatoth@dplaw.com.
+- Email: the domain has never had mail. Set up info@ forwarding to cafegroup@dplaw.com (Lucretia's mailbox is being retired).
 
 ## Verification
 - `node build.mjs && python3 -m http.server -d dist 8000` and load `http://localhost:8000/`.
