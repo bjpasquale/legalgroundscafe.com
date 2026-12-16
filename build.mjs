@@ -289,7 +289,7 @@ const privateRoom = () => `
   ${SPEC}
   <div class="prose">
     <h2>How it works</h2>
-    <p>Send the form below or call <a href="tel:${site.phoneTel}">${esc(site.phone)}</a> with a date, a time, and a headcount. We confirm by email, usually within a business day. Order from the regular menu when you arrive.</p>
+    <p>Send the form below, or call the café at <a href="tel:${site.phoneTel}">${esc(site.phone)}</a> and ask for Jeff or Sam, with a date, a time, and a headcount. We confirm by email, usually within a business day. Order from the regular menu when you arrive.</p>
     <p>Need it for a smaller meeting? The same room is free for up to ${site.conferenceRoomMinutes} minutes. Same form, or just call.</p>
     <h2 id="request">Request a date</h2>
   </div>
@@ -385,7 +385,7 @@ const thanks = () => `
 <div class="wrap narrow page-head">
   <span class="label">Thank you</span>
   <h1>Got it.</h1>
-  <p>We'll be in touch, usually within a business day. If it's urgent, call <a href="tel:${site.phoneTel}">${esc(site.phone)}</a>.</p>
+  <p>We'll be in touch, usually within a business day. If it's urgent, call the café at <a href="tel:${site.phoneTel}">${esc(site.phone)}</a> and ask for Jeff or Sam.</p>
   <a class="btn" href="${u("/")}">Back to the café</a>
 </div>
 `;
