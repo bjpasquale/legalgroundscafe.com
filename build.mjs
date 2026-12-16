@@ -159,7 +159,7 @@ ${body}
 `;
 }
 
-const SPEC = `<div class="spec"><div><b>${site.privateRoom.min}–${site.privateRoom.max}</b><span>seats at one long table</span></div><div><b>$0</b><span>reservation fee</span></div><div><b>Free lot</b><span>parking behind the building</span></div></div>`;
+const SPEC = `<div class="spec"><div><b>${site.privateRoom.min}–${site.privateRoom.max}</b><span>seats at one long table</span></div><div><b>$0</b><span>reservation fee</span></div><div><b>Free parking lot</b><span>parking behind the building</span></div></div>`;
 const ph = (label, ratio = "r43") => `<div class="ph ${ratio}" aria-hidden="true">Photo coming:<br>${esc(label)}</div>`;
 
 // ---------- Pages ----------
