@@ -1,4 +1,5 @@
 /* Open-now badge and closure banner, computed from the hours embedded in the page. No network. */
+window.lgcReady = true;
 (function () {
   var el = document.getElementById("hours-data");
   if (!el) return;
@@ -33,6 +34,7 @@
     return r ? { open: r.open, close: r.close } : { closed: true };
   }
 
+  function update() {
   var n = nowParts();
   var today = scheduleFor(n.date);
   var text, cls;
@@ -64,8 +66,12 @@
     else if (t0.note) msg = "Today: " + t0.note + " — open " + fmt(t0.open) + " to " + fmt(t0.close) + ".";
     else if (t1.closed && t1.note) msg = "Tomorrow: " + t1.note.replace(/^Closed /i, "closed ") + ".";
     else if (t1.note) msg = "Tomorrow: " + t1.note + " — open " + fmt(t1.open) + " to " + fmt(t1.close) + ".";
-    if (msg) { banner.textContent = msg; banner.hidden = false; }
+    if (msg) { banner.textContent = msg; banner.hidden = false; } else { banner.hidden = true; }
   }
+  }
+  update();
+  setInterval(update, 60000);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) update(); });
 })();
 
 /* Scroll reveal: fade elements up as they enter the viewport, staggered within each batch.

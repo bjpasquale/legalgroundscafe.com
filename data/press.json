@@ -11,7 +11,8 @@
       "outlet": "Eat This, Not That!",
       "title": "Best Breakfast in Every State",
       "detail": "Delaware's pick.",
-      "url": "https://www.eatthis.com/best-breakfast-every-state/"
+      "url": "https://www.eatthis.com/best-breakfast-every-state/",
+      "year": 2022
     },
     {
       "outlet": "Delaware Online",
@@ -23,23 +24,44 @@
       "outlet": "Town Square Delaware",
       "year": 2020,
       "title": "A Latte Talent at Elsmere's Legal Grounds Cafe",
-      "url": ""
+      "url": "https://townsquaredelaware.com/2020/01/31/a-latte-talent-at-elsmeres-legal-grounds-cafe/"
     },
     {
       "outlet": "Nextdoor",
       "title": "Neighborhood Favorite",
       "detail": "Voted by neighbors, 2020 through 2024.",
-      "url": "",
-      "confirm": true
+      "url": ""
     }
   ],
   "reviewSites": [
-    { "name": "Google", "note": "4.8 stars from more than 400 reviews", "key": "google" },
-    { "name": "TripAdvisor", "note": "Ranked #1 of 29 coffee & tea spots in Wilmington", "key": "tripadvisor" },
-    { "name": "Yelp", "note": "140 reviews and counting", "key": "yelp" }
+    {
+      "name": "Google",
+      "note": "4.8 stars from more than 400 reviews",
+      "key": "google"
+    },
+    {
+      "name": "TripAdvisor",
+      "note": "Ranked #1 for coffee & tea in Wilmington",
+      "key": "tripadvisor"
+    },
+    {
+      "name": "Yelp",
+      "note": "140 reviews and counting",
+      "key": "yelp"
+    }
   ],
   "quotes": [
-    { "text": "Everyone raves about the salmon avocado toast and it does not disappoint. Everything is made to order so it comes out fresh.", "who": "Anna P.", "source": "Yelp", "year": 2018 },
-    { "text": "Going to be my favorite spot for breakfast now. Staff are super friendly.", "who": "Jennifer G.", "source": "Yelp", "year": 2018 }
+    {
+      "text": "Everyone raves about the salmon avocado toast and it does not disappoint. Everything is made to order so it comes out fresh.",
+      "who": "Anna P.",
+      "source": "Yelp",
+      "year": 2018
+    },
+    {
+      "text": "Going to be my favorite spot for breakfast now. Staff are super friendly.",
+      "who": "Jennifer G.",
+      "source": "Yelp",
+      "year": 2018
+    }
   ]
 }

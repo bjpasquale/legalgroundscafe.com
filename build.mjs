@@ -90,7 +90,7 @@ function layout({ path, title, desc, body, ld, current }) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>document.documentElement.classList.add("js")</script>
+<script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.lgcReady)document.documentElement.classList.remove("js")},3000)</script>
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${site.url}${path}">
@@ -172,7 +172,7 @@ const home = () => `
       <p class="lede">A small European-style café on Kirkwood Highway, minutes from downtown Wilmington. Everything made to order, seven days a week.</p>
       <ul class="facts">
         <li><span class="label">Hours</span><span>${hoursGroups().map((g) => esc(`${g.label} ${g.text}`)).join("<br>")}</span></li>
-        <li><span class="label">Where</span><span><a href="${site.directionsUrl}" rel="noopener">${esc(addr1)}, ${esc(site.address.city)}</a> · free parking</span></li>
+        <li><span class="label">Where</span><span>${esc(addr1)}, ${esc(site.address.city)} · free parking<br><a class="go" href="${site.directionsUrl}" rel="noopener">Get directions</a></span></li>
         <li><span class="label">Call</span><span><a href="tel:${site.phoneTel}">${esc(site.phone)}</a></span></li>
       </ul>
       <div class="btn-row"><a class="btn primary" href="${u("/menu/")}">See the menu</a><a class="btn" href="${u("/private-room/")}">Book the private room</a></div>
@@ -181,7 +181,7 @@ const home = () => `
   </div>
 </section>
 
-<div class="press-line"><div class="wrap creds"><a href="${press.headline.url}" rel="noopener"><span class="serif">“${esc(press.headline.text)}”</span><small>${esc(press.headline.outlet)}, ${press.headline.year}</small></a><a href="${site.social.tripadvisor}" rel="noopener"><span class="serif">#1 of 29 coffee &amp; tea spots in Wilmington</span><small>TripAdvisor, 5.0 rating</small></a></div></div>
+<div class="press-line"><div class="wrap creds"><a href="${press.headline.url}" rel="noopener"><span class="serif">“${esc(press.headline.text)}”</span><small>${esc(press.headline.outlet)}, ${press.headline.year}</small></a><a href="${site.social.tripadvisor}" rel="noopener"><span class="serif">#1 for coffee &amp; tea in Wilmington</span><small>TripAdvisor, 5.0 rating</small></a></div></div>
 
 <section class="section">
   <div class="wrap">
@@ -324,7 +324,7 @@ const visit = () => `
   <div class="btn-row"><a class="btn primary" href="${site.directionsUrl}" rel="noopener">Get directions</a><a class="btn" href="tel:${site.phoneTel}">Call ${esc(site.phone)}</a></div>
 </div>
 <div class="wrap narrow page-body prose">
-  <img src="${u("/assets/img/exterior.jpg")}" alt="The café's front on Kirkwood Highway: black awning lettered Legal Grounds Café, blue double doors, planters full of flowers, and a mosaic bistro table." width="1010" height="1300" fetchpriority="high" class="figure-wide">
+  <img src="${u("/assets/img/exterior.jpg")}" alt="The café's front on Kirkwood Highway: black awning lettered Legal Grounds Café, blue double doors, planters full of flowers, and a mosaic bistro table." width="1000" height="1360" fetchpriority="high" class="figure-wide pos-top">
   <h2>Hours</h2>
   <ul class="hours-list">${hoursList}</ul>
   <p>We close the kitchen and the doors at 3. Holiday hours show up at the top of every page the day before.</p>
@@ -336,7 +336,7 @@ const visit = () => `
     <li><b>Outside:</b> a patio with heaters for the shoulder seasons, and flowers all summer.</li>
     <li><b>The private room:</b> free for a meeting of up to ${site.conferenceRoomMinutes} minutes, or booked for ${site.privateRoom.min} to ${site.privateRoom.max} people at no fee. <a href="${u("/private-room/")}">Book it here</a>.</li>
   </ul>
-  <img src="${u("/assets/img/patio.jpg")}" alt="The patio under a canopy: a mosaic table, planters of red canna lilies and sweet-potato vine, and the parking lot beyond." width="1010" height="1300" loading="lazy" class="photo">
+  <img src="${u("/assets/img/patio.jpg")}" alt="The patio under a canopy: a mosaic table, planters of red canna lilies and sweet-potato vine, and the parking lot beyond." width="1000" height="1360" loading="lazy" class="photo">
   <h2>Bringing kids</h2>
   <p>Kids are welcome. We have high chairs, and a PB&amp;J on sourdough is on the menu for them. Weekday mornings are the calmest time to come with little ones.</p>
   <div class="tw">
