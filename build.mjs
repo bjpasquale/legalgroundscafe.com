@@ -359,8 +359,6 @@ const story = () => `
   <blockquote class="quote"><p>“Best coffee shop in Delaware.”</p><cite>USA Today, 2019</cite></blockquote>
   <p>The people who come in every morning have kept us on the lists since. Most of them we know by name and by order. We'd like to know yours.</p>
   <div class="story-row"><img src="${u("/assets/img/rivalbros.jpg")}" alt="Proudly serving Rival Bros Coffee Roasters, established 2011." width="400" height="500" loading="lazy"><div><p class="label">Our coffee</p><p>Roasted by <a href="${site.roaster.url}" rel="noopener">${esc(site.roaster.name)}</a> in Philadelphia, delivered fresh every week.</p></div></div>
-  <p class="label" style="margin-top:32px">Also from the family</p>
-  <p><a href="${site.sister.url}" rel="noopener">${site.sister.name}</a>, ${site.sister.blurb}.</p>
 </div>
 `;
 
