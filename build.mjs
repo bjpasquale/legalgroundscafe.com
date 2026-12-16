@@ -113,7 +113,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : ""}
 <div class="banner" id="closure-banner" hidden></div>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="${u("/")}" aria-label="${esc(site.name)} home"><img src="${u("/assets/img/figure.png")}" alt="" width="640" height="900"><span>Legal Grounds<br>Café</span></a>
+    <a class="brand" href="${u("/")}" aria-label="${esc(site.name)} home"><img src="${u("/assets/img/figure.png")}" alt="" width="640" height="900"><span>Legal<br>Grounds<br>Café</span></a>
     <nav class="nav" aria-label="Main">
       ${NAV.map(([p, l]) => `<a href="${u(p)}"${current === p ? ' aria-current="page"' : ""}>${l}</a>`).join("\n      ")}
     </nav>
@@ -128,7 +128,7 @@ ${body}
     <div class="foot-grid">
       <div class="foot-brand">
         <img src="${u("/assets/img/figure.png")}" alt="" width="640" height="900">
-        <div><span class="wordmark">Legal Grounds Café</span><span class="foot-sub">Elsmere, Delaware · since 2017</span><p class="credit">Presented by <a href="${site.lawFirm.url}" rel="noopener">${esc(site.lawFirm.name)}</a> and <a href="https://othde.com" rel="noopener">Old Town Hall Associates</a></p></div>
+        <div><span class="wordmark">Legal<br>Grounds<br>Café</span><span class="foot-sub">Elsmere, Delaware · since 2017</span><p class="credit">Presented by <a href="${site.lawFirm.url}" rel="noopener">${esc(site.lawFirm.name)}</a> and <a href="https://othde.com" rel="noopener">Old Town Hall Associates</a></p></div>
       </div>
       <div>
         <h2 class="foot-h">Find us</h2>
@@ -200,7 +200,8 @@ const home = () => `
       <li><b>Parking</b><span>Free, in our lot behind the building.</span></li>
       <li><b>Wi-Fi</b><span>Free. Laptops are welcome.</span></li>
       <li><b>Outdoor seating</b><span>A patio with heaters, so it stays useful into the cooler months.</span></li>
-      <li><b>The private room</b><span>Free to reserve for a group of ${site.privateRoom.min} to ${site.privateRoom.max}, or for a smaller meeting of up to ${site.conferenceRoomMinutes} minutes. <a href="${u("/private-room/")}">Details and booking</a>.</span></li>
+      <li><b>The private room</b><span>Groups of ${site.privateRoom.min} to ${site.privateRoom.max} can book it free. Smaller meeting? It's free for up to ${site.conferenceRoomMinutes} minutes. <a href="${u("/private-room/")}">Details and booking</a>.</span></li>
+      <li><b>Local art</b><span>Paintings by local artists on the walls. Artists, <a href="${u("/story/#art")}">ask about showing yours</a>.</span></li>
       <li><b>Kids</b><span>Welcome, and we have high chairs.</span></li>
       <li><b>Gift cards</b><span>By email in a minute, or a physical card at the register.</span></li>
     </ul>
@@ -209,7 +210,7 @@ const home = () => `
 
 <section class="section room">
   <div class="wrap two">
-    <div><img src="${u("/assets/img/private-room.jpg")}" alt="The private dining room: a long reclaimed-wood table with bentwood chairs, leather armchairs, and a wall-mounted screen under the copper ceiling." width="1800" height="1800" loading="lazy"></div>
+    <div><img src="${u("/assets/img/private-room.jpg")}" alt="The private dining room: a long reclaimed-wood table with bentwood chairs, leather armchairs, and a wall-mounted screen under the copper ceiling." width="1800" height="1800" loading="lazy" class="sq"></div>
     <div>
       <span class="label">The private room</span>
       <h2>Your own room, no fee.</h2>
@@ -224,8 +225,8 @@ const home = () => `
   <div class="wrap">
     <div class="section-head centered"><span class="label">Ownership</span><h2>Who's behind Legal Grounds?</h2><p>The café was opened by the law firm upstairs and is owned with its sister real estate company. Both are a few steps away.</p></div>
     <div class="owners">
-      <a class="owner" href="${site.lawFirm.url}" rel="noopener"><span class="owner-img"><img src="${u("/assets/img/dplaw.jpg")}" alt="The four named partners of Doroshow, Pasquale, Krawitz & Bhaya in front of the firm's sign." width="940" height="1000" loading="lazy"></span><span class="owner-body"><span class="label">Law firm · Est. 1978</span><h3>${esc(site.lawFirm.name)}</h3><p>A Delaware personal injury and workers' compensation firm since 1978, with its main office upstairs from the café and offices across the state. They opened Legal Grounds in 2017 so their employees, clients and neighbors would have somewhere good to go.</p><span class="more">Visit dplaw.com</span></span></a>
-      <a class="owner" href="https://othde.com" rel="noopener"><span class="owner-img"><img src="${u("/assets/img/oth.jpg")}" alt="Liz Plaza, an Old Town Hall Associates office property: a brick-and-glass building with a law office on the corner." width="1400" height="612" loading="lazy"></span><span class="owner-body"><span class="label">Commercial real estate · Wilmington</span><h3>Old Town Hall Associates</h3><p>Family-owned commercial real estate, with office properties throughout Delaware, including LGC's home at 1208.</p><span class="more">Visit othde.com</span></span></a>
+      <a class="owner" href="${site.lawFirm.url}" rel="noopener"><span class="owner-img"><img src="${u("/assets/img/dplaw.jpg")}" alt="The four named partners of Doroshow, Pasquale, Krawitz & Bhaya in front of the firm's sign." width="940" height="1000" loading="lazy" style="object-position:center 4%"></span><span class="owner-body"><span class="label">Law firm · Est. 1978</span><h3>${esc(site.lawFirm.name)}</h3><p>A Delaware personal injury and workers' compensation firm since 1978, with its main office upstairs from the café and offices across the state. They opened Legal Grounds in 2017 so their employees, clients and neighbors would have somewhere good to go.</p><span class="more">Visit dplaw.com</span></span></a>
+      <a class="owner" href="https://othde.com" rel="noopener"><span class="owner-img"><img src="${u("/assets/img/oth.jpg")}" alt="Liz Plaza, an Old Town Hall Associates office property: a brick-and-glass building with a law office on the corner." width="1400" height="612" loading="lazy" style="object-position:35% center"></span><span class="owner-body"><span class="label">Commercial real estate · Wilmington</span><h3>Old Town Hall Associates</h3><p>Family-owned commercial real estate, with office properties throughout Delaware, including LGC's home at 1208.</p><span class="more">Visit othde.com</span></span></a>
     </div>
   </div>
 </section>
@@ -284,7 +285,7 @@ const privateRoom = () => `
   <p>Groups of ${site.privateRoom.min} to ${site.privateRoom.max}. Book clubs, firm lunches, birthdays, study groups, a deposition that needs good coffee.</p>
 </div>
 <div class="wrap narrow page-body">
-  <img src="${u("/assets/img/private-room.jpg")}" alt="Three views of the private room: leather armchairs by the door, the long reclaimed-wood table with bentwood chairs, and the wall screen." width="1800" height="1800" class="photo photo-full" fetchpriority="high">
+  <img src="${u("/assets/img/private-room.jpg")}" alt="Three views of the private room: leather armchairs by the door, the long reclaimed-wood table with bentwood chairs, and the wall screen." width="1800" height="1800" class="photo photo-full sq" fetchpriority="high">
   ${SPEC}
   <div class="prose">
     <h2>How it works</h2>
@@ -323,7 +324,7 @@ const visit = () => `
   <div class="btn-row"><a class="btn primary" href="${site.directionsUrl}" rel="noopener">Get directions</a><a class="btn" href="tel:${site.phoneTel}">Call ${esc(site.phone)}</a></div>
 </div>
 <div class="wrap narrow page-body prose">
-  <img src="${u("/assets/img/exterior.jpg")}" alt="The café's front on Kirkwood Highway: black awning lettered Legal Grounds Café, blue double doors, planters full of flowers, and a mosaic bistro table." width="1000" height="1360" fetchpriority="high" class="figure-wide pos-top">
+  <div class="photo-pair"><img src="${u("/assets/img/exterior.jpg")}" alt="The café's front on Kirkwood Highway: black awning lettered Legal Grounds Café, blue double doors, planters full of flowers, and a mosaic bistro table." width="1000" height="1360" fetchpriority="high"><img src="${u("/assets/img/patio.jpg")}" alt="The patio under a canopy: a mosaic table, planters of red canna lilies and sweet-potato vine, and the parking lot beyond." width="1000" height="1360" loading="lazy"></div>
   <h2>Hours</h2>
   <ul class="hours-list">${hoursList}</ul>
   <p>We close the kitchen and the doors at 3. Holiday hours show up at the top of every page the day before.</p>
@@ -331,11 +332,10 @@ const visit = () => `
   <p>We're on Kirkwood Highway (Route 2) in Elsmere, about ten minutes west of downtown Wilmington and a few minutes from I-95. Park free in the lot behind the building and walk around to the blue doors under the awning.</p>
   <h2>Sitting down</h2>
   <ul>
-    <li><b>Inside:</b> a European-style room with a marble counter, small tables, and a copper ceiling. Laptops welcome, and the Wi-Fi is free.</li>
+    <li><b>Inside:</b> a European-style room with a marble counter, small tables, a copper ceiling, and paintings by local artists. Laptops welcome, and the Wi-Fi is free.</li>
     <li><b>Outside:</b> a patio with heaters for the shoulder seasons, and flowers all summer.</li>
-    <li><b>The private room:</b> free to reserve for a group of ${site.privateRoom.min} to ${site.privateRoom.max}, or for a smaller meeting of up to ${site.conferenceRoomMinutes} minutes. <a href="${u("/private-room/")}">Book it here</a>.</li>
+    <li><b>The private room:</b> groups of ${site.privateRoom.min} to ${site.privateRoom.max} can book it free. Smaller meeting? It's free for up to ${site.conferenceRoomMinutes} minutes. <a href="${u("/private-room/")}">Book it here</a>.</li>
   </ul>
-  <img src="${u("/assets/img/patio.jpg")}" alt="The patio under a canopy: a mosaic table, planters of red canna lilies and sweet-potato vine, and the parking lot beyond." width="1000" height="1360" loading="lazy" class="photo">
   <h2>Bringing kids</h2>
   <p>Kids are welcome. We have high chairs, and a PB&amp;J on sourdough is on the menu for them. Weekday mornings are the calmest time to come with little ones.</p>
   <div class="tw">
@@ -354,7 +354,7 @@ const story = () => `
 <div class="wrap narrow page-body prose">
   <p class="story-lede">Legal Grounds opened in 2017 on the ground floor of 1208 Kirkwood Highway, the building that houses the law offices of <a href="${site.lawFirm.url}" rel="noopener">${esc(site.lawFirm.name)}</a>. The firm opened it for two groups of people: its own employees, who wanted somewhere good to get coffee and lunch without leaving the building, and the neighborhood of Elsmere, which didn't have a café of its own.</p>
   <p>The room was built to feel like the cafés the family loves in Europe. A pressed-copper ceiling, a marble counter, black bistro chairs, framed prints on sage-green walls. It photographs well, but it's better in person at seven in the morning with the light coming in.</p>
-  <img src="${u("/assets/img/artwall.jpg")}" alt="A wall of abstract paintings by a local artist above a butcher-block table with a vase of flowers, under the copper ceiling." width="1010" height="1346" loading="lazy" class="figure-wide">
+  <div class="art-row" id="art"><img src="${u("/assets/img/artwall.jpg")}" alt="A wall of abstract paintings by a local artist above a butcher-block table with a vase of flowers, under the copper ceiling." width="1010" height="1346" loading="lazy"><div><span class="label">Local art</span><h2>On the walls.</h2><p>The paintings above the tables are by local artists. Paint around here, too? Ask at the counter or <a href="tel:${site.phoneTel}">call the café</a> about showing your work.</p></div></div>
   <p>The coffee comes from <a href="${site.roaster.url}" rel="noopener">${esc(site.roaster.name)}</a>, a small roaster in Philadelphia. The quiche is baked here, and it changes every day. The sandwiches are made when you order them, which is why we ask for a little patience at the lunch rush.</p>
   <blockquote class="quote"><p>“Best coffee shop in Delaware.”</p><cite>USA Today, 2019</cite></blockquote>
   <p>The people who come in every morning have kept us on the lists since. Most of them we know by name and by order. We'd like to know yours.</p>
