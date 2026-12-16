@@ -297,6 +297,7 @@ const privateRoom = () => `
     <input type="hidden" name="_subject" value="Private room request from legalgroundscafe.com">
     <input type="hidden" name="_next" value="${site.url}/thanks/">
     <input type="hidden" name="_captcha" value="false">
+    ${site.formCc ? `<input type="hidden" name="_cc" value="${site.formCc}">` : ""}
     <input type="hidden" name="_template" value="table">
     <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="grid2">

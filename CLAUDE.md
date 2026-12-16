@@ -18,7 +18,7 @@ Squarespace site in September 2026. Ben manages it; the café is presented by th
   `BASE=/<repo>` for the preview URL; adding `CNAME` (containing `legalgroundscafe.com`) switches
   it to the domain root.
 - **Newsletter signup** links to Square's free hosted sign-up page (`site.json → signupUrl`); those emails land in Square's Collected Emails as the café's own data and export normally.
-- **Forms** (private room request) post to FormSubmit at `site.json → formEndpoint` (cafegroup@dplaw.com, the café staff list, which accepts outside mail; Ben 12/16/2026)
+- **Forms** (private room request) post to FormSubmit at `site.json → formEndpoint` to Jeff Maverick, with Sam Alvarez on `_cc` (`site.json → formCc`); Ben 12/16/2026. Activation goes to the primary address (Jeff)
   FormSubmit needs a one-time activation click from that inbox after
   the first submission. No account, no server.
 
