@@ -33,7 +33,7 @@ Squarespace site in September 2026. Ben manages it; the café is presented by th
   Never transfer first; Squarespace blocks nameserver edits while a transfer is pending.
 - GitHub Pages records: four apex A records (185.199.108–111.153) + `www` CNAME →
   `bjpasquale.github.io`. Enforce HTTPS in repo settings once the cert issues.
-- Email: the domain has never had mail. Set up info@ forwarding to cafegroup@dplaw.com (Lucretia's mailbox is being retired).
+- Email: the domain has never had mail, so the site lists no email address (Ben 12/16/2026: not setting up forwarding now). Add `email` back to data/site.json only once an address works.
 
 ## Verification
 - `node build.mjs && python3 -m http.server -d dist 8000` and load `http://localhost:8000/`.

@@ -42,7 +42,6 @@ const orgLd = {
   name: site.name,
   url: site.url,
   telephone: site.phoneTel,
-  email: site.email,
   image: `${site.url}/assets/img/room.jpg`,
   logo: `${site.url}/assets/img/logo.png`,
   priceRange: "$",
@@ -142,7 +141,7 @@ ${body}
       </div>
       <div>
         <h2 class="foot-h">Reach us</h2>
-        <p><a href="tel:${site.phoneTel}">${esc(site.phone)}</a><br><a href="mailto:${site.email}">${site.email}</a></p>
+        <p><a href="tel:${site.phoneTel}">${esc(site.phone)}</a></p>
         <p class="foot-links"><a href="${site.social.instagram}" rel="noopener">Instagram</a><a href="${site.social.facebook}" rel="noopener">Facebook</a><a href="${site.social.yelp}" rel="noopener">Yelp</a><a href="${site.social.tripadvisor}" rel="noopener">TripAdvisor</a></p>
       </div>
     </div>
@@ -252,8 +251,8 @@ function menuPage() {
   const sec = menu.sections.map((s) => {
     let body;
     if (s.sizes) {
-      body = `<div class="sized"><div class="h"></div>${s.sizes.map((z) => `<div class="h p">${z}</div>`).join("")}` +
-        s.items.map((it) => `<div class="n">${esc(it.name)}${it.desc ? `<small>${esc(it.desc)}</small>` : ""}</div>` + it.prices.map((p) => `<div class="p${p == null ? " none" : ""}">${p == null ? '<span aria-hidden="true">–</span><span class="sr-only">not offered</span>' : money(p)}</div>`).join("")).join("") + `</div>`;
+      body = `<table class="sized"><caption class="sr-only">${esc(s.title)} prices by size</caption><thead><tr><td></td>${s.sizes.map((z) => `<th scope="col">${esc(z)}</th>`).join("")}</tr></thead><tbody>` +
+        s.items.map((it) => `<tr><th scope="row">${esc(it.name)}${it.desc ? `<small>${esc(it.desc)}</small>` : ""}</th>` + it.prices.map((p) => `<td${p == null ? ' class="none"' : ""}>${p == null ? '<span aria-hidden="true">–</span><span class="sr-only">not offered</span>' : money(p)}</td>`).join("") + `</tr>`).join("") + `</tbody></table>`;
     } else {
       body = `<ul class="menu-list">` + s.items.map((it) => `<li class="menu-item"><span class="name">${esc(it.name)}${(it.tags || []).map((t) => `<span class="tag" title="${esc(menu.legend[t] || t)}" aria-label="${esc(menu.legend[t] || t)}">${t}</span>`).join("")}</span><span class="price">${money(it.price)}</span>${it.desc ? `<span class="desc">${esc(it.desc)}</span>` : ""}</li>`).join("") + `</ul>`;
     }
