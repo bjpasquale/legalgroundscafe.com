@@ -196,7 +196,7 @@ const home = () => `
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head"><span class="label">Good to know</span><h2>The practical questions, answered.</h2></div>
+    <div class="section-head"><span class="label">Good to know</span><h2>Before you visit.</h2></div>
     <ul class="know">
       <li><b>Parking</b><span>Free, in our lot behind the building.</span></li>
       <li><b>Wi-Fi</b><span>Free. Laptops are welcome.</span></li>
@@ -225,7 +225,7 @@ const home = () => `
   <div class="wrap">
     <div class="section-head centered"><span class="label">Ownership</span><h2>Who's behind Legal Grounds?</h2><p>The café was opened by the law firm upstairs and is owned with its sister real estate company. Both are a few steps away.</p></div>
     <div class="owners">
-      <a class="owner" href="${site.lawFirm.url}" rel="noopener"><span class="owner-img"><img src="${u("/assets/img/dplaw.jpg")}" alt="The four named partners of Doroshow, Pasquale, Krawitz & Bhaya in front of the firm's sign." width="940" height="1000" loading="lazy"></span><span class="owner-body"><span class="label">Law firm · Est. 1978</span><h3>${esc(site.lawFirm.name)}</h3><p>Delaware's personal injury and workers' compensation firm, with its main office upstairs from the café and offices across the state. They opened Legal Grounds in 2017 so their employees, clients and neighbors would have somewhere good to go.</p><span class="more">Visit dplaw.com</span></span></a>
+      <a class="owner" href="${site.lawFirm.url}" rel="noopener"><span class="owner-img"><img src="${u("/assets/img/dplaw.jpg")}" alt="The four named partners of Doroshow, Pasquale, Krawitz & Bhaya in front of the firm's sign." width="940" height="1000" loading="lazy"></span><span class="owner-body"><span class="label">Law firm · Est. 1978</span><h3>${esc(site.lawFirm.name)}</h3><p>A Delaware personal injury and workers' compensation firm since 1978, with its main office upstairs from the café and offices across the state. They opened Legal Grounds in 2017 so their employees, clients and neighbors would have somewhere good to go.</p><span class="more">Visit dplaw.com</span></span></a>
       <a class="owner" href="https://othde.com" rel="noopener"><span class="owner-img"><img src="${u("/assets/img/oth.jpg")}" alt="Liz Plaza, an Old Town Hall Associates office property: a brick-and-glass building with a law office on the corner." width="1400" height="612" loading="lazy"></span><span class="owner-body"><span class="label">Commercial real estate · Wilmington</span><h3>Old Town Hall Associates</h3><p>Family-owned commercial real estate, with office properties throughout Delaware, including LGC's home at 1208.</p><span class="more">Visit othde.com</span></span></a>
     </div>
   </div>
@@ -281,7 +281,7 @@ function menuPage() {
 const privateRoom = () => `
 <div class="wrap narrow page-head">
   <span class="label">Private room</span>
-  <h1>A room of your own, no reservation fee.</h1>
+  <h1>A private room for ${site.privateRoom.min}–${site.privateRoom.max}, free to reserve.</h1>
   <p>Groups of ${site.privateRoom.min} to ${site.privateRoom.max}. Book clubs, firm lunches, birthdays, study groups, a deposition that needs good coffee.</p>
 </div>
 <div class="wrap narrow page-body">
@@ -349,7 +349,7 @@ const visit = () => `
 const story = () => `
 <div class="wrap narrow page-head">
   <span class="label">Our story</span>
-  <h1>A café opened by the law firm next door.</h1>
+  <h1>Why a law firm opened a neighborhood café.</h1>
   <p>Hence the name, and the lady with the scales on our sign.</p>
 </div>
 <div class="wrap narrow page-body prose">
@@ -384,8 +384,8 @@ const pressPage = () => `
 const thanks = () => `
 <div class="wrap narrow page-head">
   <span class="label">Thank you</span>
-  <h1>Got it.</h1>
-  <p>We'll be in touch, usually within a business day. If it's urgent, call the café at <a href="tel:${site.phoneTel}">${esc(site.phone)}</a> and ask for Jeff or Sam.</p>
+  <h1>We've received your room request.</h1>
+  <p>It's confirmed once you hear back from us, usually within a business day. If it's urgent, call the café at <a href="tel:${site.phoneTel}">${esc(site.phone)}</a> and ask for Jeff or Sam.</p>
   <a class="btn" href="${u("/")}">Back to the café</a>
 </div>
 `;
