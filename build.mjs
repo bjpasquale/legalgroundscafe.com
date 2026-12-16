@@ -337,7 +337,7 @@ const visit = () => `
   </ul>
   <img src="${u("/assets/img/patio.jpg")}" alt="The patio under a canopy: a mosaic table, planters of red canna lilies and sweet-potato vine, and the parking lot beyond." width="1010" height="1300" loading="lazy" class="photo">
   <h2>Bringing kids</h2>
-  <p>Kids are welcome. We have high chairs, and a PB&amp;J on sourdough is on the menu for them. Weekend mornings are the calmest time to come with little ones.</p>
+  <p>Kids are welcome. We have high chairs, and a PB&amp;J on sourdough is on the menu for them. Weekday mornings are the calmest time to come with little ones.</p>
   <div class="tw">
     <h3>Planning the rest of the weekend?</h3>
     <p>The family that runs the café also writes <a href="${site.sister.url}" rel="noopener">${site.sister.name}</a>, ${site.sister.blurb}: what's on this weekend around Wilmington, sorted by age, with the honest details about parking, cost, and crowds.</p>
