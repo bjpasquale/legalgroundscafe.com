@@ -22,6 +22,9 @@ Squarespace site in September 2026. Ben manages it; the café is presented by th
   FormSubmit needs a one-time activation click from that inbox after
   the first submission. No account, no server.
 
+- **Holidays** (standing policy, emailed to Bob/Kathleen/Marty 12/16/2026; matches Square sales since 2022): closed Labor Day, Thanksgiving, Christmas Day; New Year's Day 8:30 am–3 pm; Easter Sunday 7 am–2 pm; all other holidays normal hours; snow closings decided day-of. Each December, add next year's dates to `data/hours.json` and to Square (Locations → Legal Grounds Cafe → Special hours; entered through 2027). Google's listing is separate (Square isn't connected to it).
+- **Square location listing** (Ben 12/16/2026): hours match the site, phone (302) 543-7350, email Jeff. Keep the two in step.
+
 - **Photos:** `assets/img/`. Placeholders (`.ph` blocks in `build.mjs`) mark where real photos go;
   swap each for an `<img>` when Ben supplies them. Keep images ≤ 1800px, JPEG ~82.
 - **Money never changes hands on this site.** Gift cards and any ordering link out to Square.
