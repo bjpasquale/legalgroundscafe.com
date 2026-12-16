@@ -129,7 +129,7 @@ ${body}
     <div class="foot-grid">
       <div class="foot-brand">
         <img src="${u("/assets/img/figure.png")}" alt="" width="640" height="900">
-        <div><span class="wordmark">Legal Grounds Café</span><span class="foot-sub">Elsmere, Delaware · since 2017</span><p class="credit">Presented by <a href="${site.lawFirm.url}" rel="noopener">${esc(site.lawFirm.name)}</a> and <a href="https://othde.com" rel="noopener">Old Town Hall Associates</a></p><p class="credit">From the same family: <a href="${site.sister.url}" rel="noopener">${site.sister.name}</a></p></div>
+        <div><span class="wordmark">Legal Grounds Café</span><span class="foot-sub">Elsmere, Delaware · since 2017</span><p class="credit">Presented by <a href="${site.lawFirm.url}" rel="noopener">${esc(site.lawFirm.name)}</a> and <a href="https://othde.com" rel="noopener">Old Town Hall Associates</a></p></div>
       </div>
       <div>
         <h2 class="foot-h">Find us</h2>
