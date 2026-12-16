@@ -200,7 +200,7 @@ const home = () => `
       <li><b>Parking</b><span>Free, in our lot behind the building.</span></li>
       <li><b>Wi-Fi</b><span>Free. Laptops are welcome.</span></li>
       <li><b>Outdoor seating</b><span>A patio with heaters, so it stays useful into the cooler months.</span></li>
-      <li><b>The private room</b><span>Free for a meeting of up to ${site.conferenceRoomMinutes} minutes, or book it for a group of ${site.privateRoom.min} to ${site.privateRoom.max} at no fee. <a href="${u("/private-room/")}">Details and booking</a>.</span></li>
+      <li><b>The private room</b><span>Free to reserve for a group of ${site.privateRoom.min} to ${site.privateRoom.max}, or for a smaller meeting of up to ${site.conferenceRoomMinutes} minutes. <a href="${u("/private-room/")}">Details and booking</a>.</span></li>
       <li><b>Kids</b><span>Welcome, and we have high chairs.</span></li>
       <li><b>Gift cards</b><span>By email in a minute, or a physical card at the register.</span></li>
     </ul>
@@ -333,7 +333,7 @@ const visit = () => `
   <ul>
     <li><b>Inside:</b> a European-style room with a marble counter, small tables, and a copper ceiling. Laptops welcome, and the Wi-Fi is free.</li>
     <li><b>Outside:</b> a patio with heaters for the shoulder seasons, and flowers all summer.</li>
-    <li><b>The private room:</b> free for a meeting of up to ${site.conferenceRoomMinutes} minutes, or booked for ${site.privateRoom.min} to ${site.privateRoom.max} people at no fee. <a href="${u("/private-room/")}">Book it here</a>.</li>
+    <li><b>The private room:</b> free to reserve for a group of ${site.privateRoom.min} to ${site.privateRoom.max}, or for a smaller meeting of up to ${site.conferenceRoomMinutes} minutes. <a href="${u("/private-room/")}">Book it here</a>.</li>
   </ul>
   <img src="${u("/assets/img/patio.jpg")}" alt="The patio under a canopy: a mosaic table, planters of red canna lilies and sweet-potato vine, and the parking lot beyond." width="1000" height="1360" loading="lazy" class="photo">
   <h2>Bringing kids</h2>
