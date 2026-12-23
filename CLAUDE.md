@@ -37,7 +37,10 @@ Squarespace site in September 2026. Ben manages it; the café is presented by th
   nameservers at Squarespace → transfer registrar. Never transfer first; Squarespace blocks nameserver
   edits while a transfer is pending.
 - GitHub Pages records: four apex A records (185.199.108–111.153) + `www` CNAME →
-  `bjpasquale.github.io`. Enforce HTTPS in repo settings once the cert issues.
+  `bjpasquale.github.io`. HTTPS is enforced (cert issued 2026-12-23).
+- The Pages custom domain is set to `www.legalgroundscafe.com`; the bare domain redirects to it. Keep it that way
+  while the Squarespace site exists: Squarespace sends the bare domain to www, so a bare primary loops for anyone
+  with old DNS cached. The repo setting controls this, not the `CNAME` file (which only sets the build path).
 - Email: the domain has never had mail, so the site lists no email address (Ben 12/16/2026: not setting up forwarding now). Add `email` back to data/site.json only once an address works.
 
 ## Verification
