@@ -14,9 +14,8 @@ Squarespace site in September 2026. Ben manages it; the café is presented by th
   never the generated HTML. The menu page, footer hours, open-now badge, and JSON-LD all derive
   from these files, so a fact lives in exactly one place.
 - **Deploy:** push to `main` → `.github/workflows/deploy.yml` builds and publishes to GitHub Pages.
-  `dist/` is git-ignored. Until a `CNAME` file exists the workflow builds with
-  `BASE=/<repo>` for the preview URL; adding `CNAME` (containing `legalgroundscafe.com`) switches
-  it to the domain root.
+  `dist/` is git-ignored. The `CNAME` file (`legalgroundscafe.com`) makes it build for the
+  domain root; without it the workflow builds a preview under `/<repo>`.
 - **Newsletter signup** links to Square's free hosted sign-up page (`site.json → signupUrl`); those emails land in Square's Collected Emails as the café's own data and export normally.
 - **Forms** (private room request) post to FormSubmit at `site.json → formEndpoint` to Jeff Maverick, with Sam Alvarez on `_cc` (`site.json → formCc`); Ben 12/16/2026. Activation goes to the primary address (Jeff)
   FormSubmit needs a one-time activation click from that inbox after
@@ -31,9 +30,12 @@ Squarespace site in September 2026. Ben manages it; the café is presented by th
   That keeps the site inside GitHub Pages' terms.
 
 ## Domain / DNS
-- Registrar: Squarespace (Tucows) until transferred to Porkbun. Cutover order: stage the Porkbun
-  zone → switch nameservers at Squarespace → transfer registrar → cancel the Squarespace site.
-  Never transfer first; Squarespace blocks nameserver edits while a transfer is pending.
+- Live on the custom domain since 2026-12-23. DNS records are edited in Squarespace (Domains → DNS; each
+  session needs an emailed code from Ben). The Squarespace website plan is set to cancel 2027-04-17; the
+  domain registration is separate and must stay renewed.
+- Next: move the domain to Porkbun before 2027-04-17. Order: stage the same records at Porkbun → switch
+  nameservers at Squarespace → transfer registrar. Never transfer first; Squarespace blocks nameserver
+  edits while a transfer is pending.
 - GitHub Pages records: four apex A records (185.199.108–111.153) + `www` CNAME →
   `bjpasquale.github.io`. Enforce HTTPS in repo settings once the cert issues.
 - Email: the domain has never had mail, so the site lists no email address (Ben 12/16/2026: not setting up forwarding now). Add `email` back to data/site.json only once an address works.
